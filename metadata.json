@@ -1,0 +1,8 @@
+{
+  "name": "StudyAI",
+  "description": "AI-powered personalized learning and assessment platform for structured summaries, interactive flashcards, automated quizzes, adaptive study schedules, and learning analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
